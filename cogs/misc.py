@@ -161,7 +161,7 @@ We had to move the list to [this google sheet](<https://bit.ly/3Bd1Zbq>), it doe
         embed.add_field(name="📜 Rules:",
                 value="1. Once pinged, trainees have **3 hours** to follow tasks expected of them\n2. Trainees **must** prove they're padded by posting a photo of themselves wearing to <#395817140181008394> or <#1207845981580697650>, then they will be immune for **8 hours**\n-# (However, we encourage them to continue participating)\n3. Trainees **must** react to any ping with <:GlowDiaperCheck:1356492857237569556> after posting their photo.",
                 inline=True)
-        embed.add_field(name="<:Spank:633476981174042634> Punishments:",
+        embed.add_field(name="<:FirePupperSpank:779144608176144437> Punishments:",
                 value="Trainees that fail to follow the rules will be fined a 1000🍪 penalty.\n\nFined cookies go to <@641788291225747487>, so send your cookies to her to pay the fine\n-# `!pay <@641788291225747487> 1000` \n\nAlternatively, trainees can ping an enforcer to leave diaper-training and have their role removed\n\n**If a trainee is caught lying or reusing an old photo, they will be banned from the server for 14 days and removed from the role.**",
                 inline=True)
         embed.add_field(name="<:DiaperPink:586694083884351501> Verification Reaction:",
@@ -171,7 +171,7 @@ We had to move the list to [this google sheet](<https://bit.ly/3Bd1Zbq>), it doe
                 value="- If a trainee is asleep, they will be required to post their photo right when they wake up.\n- Trainees may provide preemptive photos if they'll be awake and unable to check Discord for ≥3 hours. When they return, they must provide another picture.\n -# A good reason and a detailed explanation must be provided to be granted amnesty. Mundane reasons won't be accepted.",
                 inline=False)
         embed.add_field(name="<:BridApplause:1356492855849385984> Users:",
-                value="<:MeruPolice:935948597063716874> **Enforcers**:\n<@178965982528798720>\n<:PaddedPat:635092900769693716> **Diaper Trainees**:\n<@210817997269499904> <@270687710316855306> <@330299397457969152> <@263440152003608578>",
+                value="<:MeruPolice:935948597063716874> **Enforcers**:\n<@178965982528798720>\n<:PaddedPat:635092900769693716> **Diaper Trainees**:\n<@674004452486807623> <@210817997269499904> <@462514589343678464> <@331507317743026176> <@883759462542897202> <@1120366281175072889> <@263440152003608578> <@1457466398589845585> <@1574527978040336616>",
                 inline=False)
         embed.set_footer(text="This post was brought to you by Anti Big Toilet")
         try: # need to try since the command errors on hybrid invoke if ctx.invoked and ctx.role_id are undefied.
