@@ -161,7 +161,7 @@ We had to move the list to [this google sheet](<https://bit.ly/3Bd1Zbq>), it doe
         embed.add_field(name="📜 Rules:",
                 value="1. Once pinged, trainees have **3 hours** to follow tasks expected of them\n2. Trainees **must** prove they're padded by posting a photo of themselves wearing to <#395817140181008394> or <#1207845981580697650>, then they will be immune for **8 hours**\n-# (However, we encourage them to continue participating)\n3. Trainees **must** react to any ping with <:GlowDiaperCheck:1356492857237569556> after posting their photo.",
                 inline=True)
-        embed.add_field(name="<:Spank:633476981174042634> Punishments:",
+        embed.add_field(name="<:FirePupperSpank:779144608176144437> Punishments:",
                 value="Trainees that fail to follow the rules will be fined a 1000🍪 penalty.\n\nFined cookies go to <@641788291225747487>, so send your cookies to her to pay the fine\n-# `!pay <@641788291225747487> 1000` \n\nAlternatively, trainees can ping an enforcer to leave diaper-training and have their role removed\n\n**If a trainee is caught lying or reusing an old photo, they will be banned from the server for 14 days and removed from the role.**",
                 inline=True)
         embed.add_field(name="<:DiaperPink:586694083884351501> Verification Reaction:",
